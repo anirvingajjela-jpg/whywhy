@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Volunteer | anaCalypto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html"><span>ana</span><h1>Calypto</h1></a></div>
+            <ul id="navbar-items">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse/index.html">Directory</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="volunteer.html" style="color: var(--accent);">Volunteer</a></li>
+                <li><a href="login.html" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <h1>Volunteer Opportunities</h1>
+        <p>Your time is the most valuable resource you can give.</p>
+        <div style="display: grid; gap: 15px; margin-top: 30px;">
+            <div style="background: white; padding: 20px; border-left: 5px solid #3498db;">
+                <h3>Food Sort Night</h3>
+                <p>Food Bank of Delaware | 4:00 PM - 7:00 PM</p>
+                <button id="volunteer-btn" class="cta-primary" onclick="volunteerSignup()">Sign Up</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function volunteerSignup() {
+            const btn = document.getElementById('volunteer-btn');
+            btn.innerText = "Application Sent!";
+            btn.style.background = "#27ae60";
+            btn.disabled = true;
+            alert("Thank you! The organization will contact you via your registered email.");
+        }
+    </script>
+</body>
+</html>
